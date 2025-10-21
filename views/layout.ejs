@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title || 'Blood Bank' %></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-gray-50 text-gray-900">
+    <nav class="bg-red-700 text-white">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        <a href="/" class="font-semibold">Blood Bank</a>
+        <div class="space-x-4">
+          <a href="/" class="hover:underline">Dashboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto p-4">
+      <%- body %>
+    </main>
+
+    <footer class="text-center text-sm text-gray-500 py-6">
+      <p>&copy; <%= new Date().getFullYear() %> Blood Bank Management</p>
+    </footer>
+  </body>
+</html>
